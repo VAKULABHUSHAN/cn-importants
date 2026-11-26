@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Computer Networks PYQ Analyzer &amp; Exam Predictor</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <button id="mobile-menu-btn" class="mobile-menu-btn" aria-label="Toggle Navigation">
+    <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </button>
+
+  <aside id="sidebar" class="sidebar">
+    <div class="brand">
+      <div class="brand-icon">
+        <svg width="28" height="28" viewBox="0 0 64 64" fill="none">
+          <circle cx="32" cy="14" r="6" fill="#22D3EE"/>
+          <circle cx="14" cy="48" r="6" fill="#3B82F6"/>
+          <circle cx="50" cy="48" r="6" fill="#A78BFA"/>
+          <circle cx="32" cy="34" r="5" fill="#22C55E"/>
+          <path d="M32 20V29M28 37L18 44M36 37L46 44M20 48H44" stroke="#38BDF8" stroke-width="3" stroke-linecap="round"/>
+        </svg>
+      </div>
+      <div>
+        <h1>CN<span>PYQ</span></h1>
+        <p>21CSC302J · 9 PDFs (8 Unique)</p>
+      </div>
+    </div>
+
+    <div class="progress-box">
+      <div class="progress-head">
+        <span>Study Progress</span>
+        <strong id="progress-pct">0%</strong>
+      </div>
+      <div class="progress-track">
+        <div id="progress-fill" class="progress-fill" style="width: 0%"></div>
+      </div>
+      <div class="progress-meta">
+        <span id="completed-count">0 completed</span>
+        <span id="bookmarked-count">0 bookmarked</span>
+      </div>
+    </div>
+
+    <nav id="nav-links" class="nav-links">
+      <a href="#dashboard" data-page="dashboard" class="nav-item active">
+        <span class="nav-dot"></span>Dashboard
+      </a>
+      <a href="#units" data-page="units" class="nav-item">
+        <span class="nav-dot"></span>Unit-Wise Study
+      </a>
+      <a href="#sec-a" data-page="sec-a" class="nav-item">
+        <span class="nav-dot"></span>Section A (1 Mark)
+      </a>
+      <a href="#sec-b" data-page="sec-b" class="nav-item">
+        <span class="nav-dot"></span>Section B (8 Marks)
+      </a>
+      <a href="#sec-c" data-page="sec-c" class="nav-item">
+        <span class="nav-dot"></span>Section C (15 Marks)
+      </a>
+      <a href="#predictions" data-page="predictions" class="nav-item">
+        <span class="nav-dot"></span>Prediction Center
+      </a>
+      <a href="#diagrams" data-page="diagrams" class="nav-item">
+        <span class="nav-dot"></span>Diagram Bank
+      </a>
+      <a href="#revision" data-page="revision" class="nav-item">
+        <span class="nav-dot"></span>Quick Revision
+      </a>
+    </nav>
+
+    <div class="sidebar-footer">
+      <button id="bookmark-filter-btn" class="btn-ghost" title="Toggle Bookmarked Only Mode">
+        ★ Bookmarks (<span id="bm-badge">0</span>)
+      </button>
+      <button id="reset-progress-btn" class="btn-ghost danger" title="Reset saved progress">
+        Reset Progress
+      </button>
+    </div>
+  </aside>
+
+  <main id="app" class="main-content"></main>
+
+  <button id="scroll-top-btn" class="scroll-top-btn" aria-label="Scroll to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
